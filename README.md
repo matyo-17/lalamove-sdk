@@ -5,6 +5,11 @@ PHP SDK for Lalamove API
 - [php8.0+](https://www.php.net/downloads.php)
 - [composer](https://getcomposer.org/download/)
 
+## Installation
+```bash
+composer require matyo-17/lalamove
+```
+
 ## Examples
 ```php
 require __DIR__.'/vendor/autoload.php';
