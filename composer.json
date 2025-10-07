@@ -1,0 +1,22 @@
+{
+    "name": "matyo-17/lalamove",
+    "description": "Lalamove SDK",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Matyo17\\Lalamove\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "matyo-17",
+            "email": "filson@tornadointernet.co"
+        }
+    ],
+    "require": {
+        "ramsey/uuid": "^4.9",
+        "guzzlehttp/guzzle": "^7.10",
+        "nesbot/carbon": "^3.10"
+    }
+}
