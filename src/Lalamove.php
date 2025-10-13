@@ -219,7 +219,6 @@ class Lalamove {
         try {
             $response = $client->request($method, $url, $options);
         } catch (ServerException|ClientException $e) {
-            var_dump($e->getResponse()->getBody()->getContents());
             throw new ApiException($e->getMessage(), $e->getCode());
         }
 
